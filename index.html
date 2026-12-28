@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | Folio by Grey Matter Labs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Yrsa:wght@600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --linen: #F5EFE6;
+      --ivory: #FFFDF9;
+      --alcove: #EFE7DB;
+      --cedar: #6B4226;
+      --cedar-soft: #986E4A;
+      --sage: #4B6547;
+      --sage-bg: #E5EFE2;
+      --terracotta: #A64E2D;
+      --ink: #211A14;
+      --muted: #51443D;
+      --hairline: #D5C3B9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--linen);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 36px 16px 64px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--ivory);
+      border: 1px solid var(--hairline);
+      border-radius: 20px;
+      padding: 36px 32px;
+      box-shadow: 0 8px 28px rgba(33, 26, 20, 0.06);
+    }
+    header {
+      border-bottom: 1px solid var(--hairline);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--sage-bg);
+      color: var(--sage);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-weight: 700;
+      font-size: 0.84rem;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-family: "Yrsa", Georgia, serif;
+      font-size: 2.35rem;
+      line-height: 1.1;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .summary {
+      background: var(--alcove);
+      border-left: 4px solid var(--cedar);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 20px 0 26px;
+    }
+    h2 {
+      font-family: "Yrsa", Georgia, serif;
+      font-size: 1.5rem;
+      margin: 28px 0 8px;
+      color: var(--cedar);
+    }
+    p, li {
+      color: var(--ink);
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a {
+      color: var(--cedar);
+      font-weight: 700;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--hairline);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    @media (max-width: 540px) {
+      .card { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="card">
+      <header>
+        <span class="badge">Zero Ads · Zero Data Selling</span>
+        <h1>Folio Privacy Policy</h1>
+        <p class="subtitle">Published by Grey Matter Labs · Effective December 29, 2026</p>
+      </header>
+
+      <section class="summary">
+        <strong>Summary.</strong> Folio collects only the account details and reading activity needed to store your personal bookshelf and synchronize shared reading challenges with friends. We do not show ads, sell personal data, or process financial transactions.
+      </section>
+
+      <h2>1. Information We Collect</h2>
+      <ul>
+        <li><strong>Account Information.</strong> When you sign in with Google or Email and Password via Firebase Authentication, we store your unique account ID, display name, email address, and optional profile photo URL.</li>
+        <li><strong>Personal Reading Library and Logs.</strong> Books, articles, comics, page counts, reading time, notes, and ratings that you add to your personal shelf and reading logs are stored privately under your account in Google Cloud Firestore.</li>
+        <li><strong>Shared Reading Challenge Standings.</strong> When you create or join a shared reading challenge, your display name, optional profile photo, and aggregated challenge progress (such as active days, effective pages, and virtual Reading Miles standings) are visible to signed-in participants of that challenge. Your private personal notes and full personal bookshelf remain private to your account.</li>
+      </ul>
+
+      <h2>2. External Book Metadata Search</h2>
+      <p>When you search for a book title inside Folio, the app sends your search query directly to public book catalogs (Google Books API and Open Library API) to retrieve titles, authors, covers, page counts, and genre categories. No account credentials or personal information are included in those search queries.</p>
+
+      <h2>3. How We Use and Store Your Data</h2>
+      <p>Your data is encrypted in transit using HTTPS and stored in Google Cloud Firestore (Firebase project hosted in Mumbai, <code>asia-south1</code>) solely to provide cross-device sync between the Folio Android app and web app. We do not use third-party advertising SDKs, behavioral ad trackers, or data brokers.</p>
+
+      <h2>4. Data Sharing</h2>
+      <p>We do not sell, rent, or trade your personal information. Data is processed only by Google Firebase infrastructure to operate authentication, database storage, and web hosting, and challenge progress summaries are shared with members of the specific challenges you choose to join.</p>
+
+      <h2>5. Account and Data Deletion</h2>
+      <p>You can delete individual reading items and logs inside the app at any time. To request permanent deletion of your Folio account and all associated personal bookshelf, reading logs, and challenge membership records, email <a href="mailto:greymatterlabs.media@gmail.com?subject=Folio%20Account%20Deletion%20Request">greymatterlabs.media@gmail.com</a> from your registered email address. Deletion requests are completed within 7 days.</p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>Folio is intended for general audiences and is not directed to children under 13. If you believe a child under 13 has provided personal data without consent, contact us and we will promptly delete it.</p>
+
+      <h2>7. Changes and Contact</h2>
+      <p>We may update this Privacy Policy as Folio evolves and will revise the effective date above. Questions or privacy requests can be sent to <a href="mailto:greymatterlabs.media@gmail.com">greymatterlabs.media@gmail.com</a>.</p>
+
+      <footer>
+        <span>Grey Matter Labs · Folio (<code>com.greymatterlabs.folio</code>)</span>
+        <a href="./terms.html">Terms of Service</a>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
